@@ -9,7 +9,7 @@
 
 - 🎓 **Education:** Information Technology student at Hanoi University
 - 💼 **Experience:** Former Backend Developer Intern at AMZ Vietnam
-- 🎯 **Seeking roles:** Java Backend / Full-stack Developer Intern
+- 🎯 **Seeking roles:** Java Backend / Software development Intern
 - 💻 **Primary stack:** Java · Spring Boot · PostgreSQL · Redis
 - 🌱 **Currently learning:** AWS · Docker · Linux · React · System Design
 - 📍 **Location:** Hanoi, Vietnam
