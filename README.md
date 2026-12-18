@@ -5,6 +5,15 @@
   <a href="https://www.linkedin.com/in/%C4%91%C3%ACnh-chi%E1%BA%BFn-nguy%E1%BB%85n-48548a343/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
+## About Me
+
+- 🎓 **Education:** Information Technology student at Hanoi University
+- 💼 **Experience:** Former Backend Developer Intern at AMZ Vietnam
+- 🎯 **Seeking roles:** Java Backend / Full-stack Developer Intern
+- 💻 **Primary stack:** Java · Spring Boot · PostgreSQL · Redis
+- 🌱 **Currently learning:** AWS · Docker · Linux · React · System Design
+- 📍 **Location:** Hanoi, Vietnam
+
 ## Technical Skills
 
 **Languages**
