@@ -57,7 +57,7 @@ Java · Spring Boot · Spring Security · PostgreSQL · Redis · Flyway · Docke
 - Signed webhook intake with deduplication and a background worker.
 - Optional Redis caching and a reproducible dashboard benchmark.
 
-[**Explore Korean Pathway CRM →**](https://github.com/NguyenChien536/Korean-Pathway-CRM)
+[**Explore Korean Pathway CRM →**](https://github.com/NguyenChien536/Korean-Pathway-CRM/tree/develop)
 
 ### 2. Synthia — Multi-Agent Research System
 **A local-demo web application for source-grounded research workflows.**
