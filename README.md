@@ -56,9 +56,9 @@ Original public repositories built from scratch *(forked and private repositorie
 - Packaged as a reproducible local Docker release (`release.ps1`) with full CI covering Python tests, Next.js build, Compose build, and smoke verification.
 
 <p align="center">
-  <img src="assets/synthia-workspace.jpg" alt="Synthia research workspace showing manuscript sections and source evidence" width="94%">
+  <img src="assets/synthia-landing.png" alt="Synthia editorial landing page showing three dedicated research pathways" width="94%">
   <br>
-  <sub><em>Real workspace capture (synthetic smoke-test fixture): structured manuscript view, live agent monitor, and traceable citation evidence.</em></sub>
+  <sub><em>Landing page captured from the production Next.js build: three dedicated research pathways with bilingual EN/VI support.</em></sub>
 </p>
 
 ---
