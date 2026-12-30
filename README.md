@@ -1,105 +1,118 @@
-<h1 align="center">Nguyen Dinh Chien</h1>
-<p align="center"><b>Java Backend · Full-stack · Applied AI</b></p>
-<p align="center">IT student at Hanoi University · Former Backend Intern at AMZ Vietnam</p>
+<!-- Profile banner -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/%C4%91%C3%ACnh-chi%E1%BA%BFn-nguy%E1%BB%85n-48548a343/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <img src="profile-banner.svg" alt="Nguyen Dinh Chien — Backend Engineering and Applied AI" width="100%">
 </p>
 
-## About Me
+<h1 align="center">Hi, I'm Nguyen Dinh Chien 👋</h1>
+<p align="center">
+  <strong>Backend Engineering · Java & Spring Boot · Applied AI</strong><br>
+  Building reliable APIs, data-driven applications and practical AI systems.
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/%C4%91%C3%ACnh-chi%E1%BA%BFn-nguy%E1%BB%85n-48548a343/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/NguyenChien536"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-- 🎓 **Education:** Information Technology student at Hanoi University
-- 💼 **Experience:** Former Backend Developer Intern at AMZ Vietnam
-- 🎯 **Seeking roles:** Java Backend / Software development Intern
-- 💻 **Primary stack:** Java · Spring Boot · PostgreSQL · Redis
-- 🌱 **Currently learning:** AWS · Docker · Linux · Spring · React · System Design
-- 📍 **Location:** Hanoi, Vietnam
+---
 
-## Technical Skills
+## About
 
-**Languages**
+I'm an Information Technology student at **Hanoi University**, interested in backend engineering and the practical application of AI.
+
+I enjoy understanding how systems work end to end: from API design and database modeling to authentication, background processing, caching, deployment and AI-powered workflows.
+
+- 🎓 **Education:** Information Technology — Hanoi University
+- 📍 **Based in:** Hanoi, Vietnam
+- 💼 **Experience:** Backend development internship experience
+- 🎯 **Current direction:** Java Backend Engineering, with growing interest in Applied AI
+- 🌱 **Currently exploring:** Distributed systems, AWS, Linux, LLM applications and system design
+
+## Core Tech Stack
 
 <p>
-  <img alt="Java" src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-475569?style=flat-square">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
 </p>
 
-**Backend Frameworks & APIs**
-
-<p>
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white">
-  <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square">
-</p>
-
-**Frontend Development**
-
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-</p>
-
-**Database & ORM**
-
-<p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
-  <img alt="pgvector" src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white">
-  <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white">
-  <img alt="Spring JDBC" src="https://img.shields.io/badge/Spring%20JDBC-6DB33F?style=flat-square&logo=spring&logoColor=white">
-  <img alt="Flyway" src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white">
-</p>
-
-**AI & Retrieval**
-
-<p>
-  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white">
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-475569?style=flat-square">
-</p>
-
-**Messaging & Background Jobs**
-
-<p>
-  <img alt="MQTT" src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white">
-  <img alt="Celery" src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white">
-</p>
-
-**Cloud & DevOps**
-
-<p>
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-</p>
-
-**Development Tools**
-
-<p>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white">
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white">
-</p>
-
-**Core concepts:** JWT, RBAC, modular monolith, caching, concurrency control, locking, idempotency.
+| Area | Tools & Technologies |
+|---|---|
+| **Backend** | Java, Spring Boot, Spring MVC, Spring Security, REST APIs |
+| **Data** | PostgreSQL, MySQL, Redis, Spring Data JPA, Hibernate, Flyway |
+| **Python & AI** | Python, NumPy, Pandas, FastAPI, LangGraph, RAG fundamentals |
+| **Frontend** | JavaScript, React, HTML, CSS, Tailwind CSS |
+| **DevOps & Cloud** | Docker, Docker Compose, GitHub Actions, AWS fundamentals, Linux fundamentals |
+| **Tools** | Git, Maven, Postman, IntelliJ IDEA, VS Code |
 
 ## Featured Projects
 
-**[Korean Pathway CRM](https://github.com/NguyenChien536/Korean-Pathway-CRM/tree/develop)** — Study abroad consulting management platform.
+### 1. Korean Pathway CRM
+**A backend CRM for a Korean study-abroad consulting center.**
 
-Java, Spring Boot, PostgreSQL, Redis · Idempotent webhooks, asynchronous workers and caching. [94.5% lower dashboard p95 latency in a controlled local benchmark](https://github.com/NguyenChien536/Korean-Pathway-CRM/blob/develop/backend/DASHBOARD.md).
+Java · Spring Boot · Spring Security · PostgreSQL · Redis · Flyway · Docker
 
-**[Synthia](https://github.com/NguyenChien536/Multi-Agent-Research-System)** — Multi-agent AI research platform.
+- JWT authentication, refresh-token rotation and role/permission-based access control.
+- Lead and customer workflows, stage transitions and consultation activities.
+- Signed webhook intake with deduplication and a background worker.
+- Optional Redis caching and a reproducible dashboard benchmark.
 
-Python, FastAPI, LangGraph, pgvector · Literature retrieval, evidence verification, asynchronous research workflows and reproducible experiments.
+[**Explore Korean Pathway CRM →**](https://github.com/NguyenChien536/Korean-Pathway-CRM)
 
-## Research & Interests
+### 2. Synthia — Multi-Agent Research System
+**A local-demo web application for source-grounded research workflows.**
 
-Power network optimization, backend system design, and applied AI.
+Python · FastAPI · LangGraph · Celery · Redis · PostgreSQL · pgvector · Next.js
+
+- Coordinates research, evidence analysis, writing and review roles.
+- Stores research state, sources and evidence for later inspection.
+- Supports literature review and selected computational research workflows.
+- Drafts require human verification; this is not an autonomous scientific authority.
+
+[**Explore Synthia →**](https://github.com/NguyenChien536/Multi-Agent-Research-System)
+
+### 3. WeatherNow
+**A responsive weather dashboard combining data from multiple providers.**
+
+React · Tailwind CSS · Recharts · Axios
+
+- Current conditions, hourly and multi-day forecasts.
+- Search, geolocation, saved cities, themes and configurable units.
+- Weather charts and an interactive Windy map.
+
+[**Explore WeatherNow →**](https://github.com/NguyenChien536/WeatherWeb)
+
+### 4. K-means Color Quantization
+**A desktop application that reduces an image's color palette using K-means clustering.**
+
+Python · NumPy · Pillow · Tkinter
+
+- Loads RGB images and clusters pixel colors.
+- Replaces pixels with their assigned cluster centroids.
+- Displays and exports the quantized image.
+
+[**Explore K-means Color Quantization →**](https://github.com/NguyenChien536/Kmeans-Color-Quantization)
+
+## What I'm Learning
+
+- Strengthening Java, Spring Boot, SQL and backend design fundamentals.
+- Understanding distributed systems, caching, messaging and reliability patterns.
+- Learning cloud deployment and operational practices with AWS, Docker and Linux.
+- Exploring how retrieval, LLMs and agent workflows can be integrated into useful software.
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NguyenChien536&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NguyenChien536&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NguyenChien536&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+</p>
+
+---
+
+<p align="center">
+  <em>Learn continuously. Build deliberately. Improve through feedback.</em>
+</p>
